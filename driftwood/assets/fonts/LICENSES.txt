@@ -1,0 +1,2 @@
+Cormorant Garamond (Christian Thalmann) and Jost (Owen Earl) are licensed under the SIL Open Font License 1.1.
+Files from the @fontsource packages on npm. https://openfontlicense.org

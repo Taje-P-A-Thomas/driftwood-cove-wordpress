@@ -1,0 +1,344 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.4/theme.json",
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "useRootPaddingAwareAlignments": true,
+    "layout": {
+      "contentSize": "700px",
+      "wideSize": "1280px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "palette": [
+        {
+          "slug": "white",
+          "name": "White",
+          "color": "#ffffff"
+        },
+        {
+          "slug": "shell",
+          "name": "Shell",
+          "color": "#fbf8f2"
+        },
+        {
+          "slug": "sand",
+          "name": "Sand",
+          "color": "#f3ebdf"
+        },
+        {
+          "slug": "sea",
+          "name": "Sea",
+          "color": "#1f6f78"
+        },
+        {
+          "slug": "sea-dark",
+          "name": "Deep sea",
+          "color": "#154e55"
+        },
+        {
+          "slug": "deep",
+          "name": "Night",
+          "color": "#13262a"
+        },
+        {
+          "slug": "coral",
+          "name": "Coral",
+          "color": "#d9704f"
+        },
+        {
+          "slug": "wood",
+          "name": "Driftwood",
+          "color": "#a68a6d"
+        },
+        {
+          "slug": "mist",
+          "name": "Mist",
+          "color": "#66787a"
+        },
+        {
+          "slug": "line",
+          "name": "Line",
+          "color": "#e6ddd0"
+        }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "slug": "display",
+          "name": "Cormorant Garamond",
+          "fontFamily": "\"Cormorant Garamond\", Georgia, \"Times New Roman\", serif",
+          "fontFace": [
+            {
+              "fontFamily": "Cormorant Garamond",
+              "fontWeight": "500",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/cormorant-garamond-latin-500-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Cormorant Garamond",
+              "fontWeight": "500",
+              "fontStyle": "italic",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/cormorant-garamond-latin-500-italic.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Cormorant Garamond",
+              "fontWeight": "600",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/cormorant-garamond-latin-600-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Cormorant Garamond",
+              "fontWeight": "600",
+              "fontStyle": "italic",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/cormorant-garamond-latin-600-italic.woff2"
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "body",
+          "name": "Jost",
+          "fontFamily": "Jost, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Jost",
+              "fontWeight": "100 900",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/jost-latin-wght-normal.woff2"
+              ]
+            }
+          ]
+        }
+      ],
+      "fontSizes": [
+        {
+          "slug": "small",
+          "name": "Small",
+          "size": "0.875rem",
+          "fluid": false
+        },
+        {
+          "slug": "medium",
+          "name": "Medium",
+          "size": "1.0625rem",
+          "fluid": false
+        },
+        {
+          "slug": "large",
+          "name": "Large",
+          "size": "1.3rem",
+          "fluid": {
+            "min": "1.15rem",
+            "max": "1.3rem"
+          }
+        },
+        {
+          "slug": "x-large",
+          "name": "Extra large",
+          "size": "2.9rem",
+          "fluid": {
+            "min": "2.1rem",
+            "max": "2.9rem"
+          }
+        },
+        {
+          "slug": "xx-large",
+          "name": "Huge",
+          "size": "5.2rem",
+          "fluid": {
+            "min": "2.9rem",
+            "max": "5.2rem"
+          }
+        }
+      ]
+    },
+    "spacing": {
+      "units": [
+        "px",
+        "rem",
+        "%",
+        "vw"
+      ],
+      "spacingSizes": [
+        {
+          "slug": "20",
+          "name": "XS",
+          "size": "0.5rem"
+        },
+        {
+          "slug": "30",
+          "name": "S",
+          "size": "1rem"
+        },
+        {
+          "slug": "40",
+          "name": "M",
+          "size": "1.5rem"
+        },
+        {
+          "slug": "50",
+          "name": "L",
+          "size": "clamp(2rem, 4vw, 3rem)"
+        },
+        {
+          "slug": "60",
+          "name": "XL",
+          "size": "clamp(3rem, 7vw, 5.5rem)"
+        },
+        {
+          "slug": "70",
+          "name": "XXL",
+          "size": "clamp(4rem, 10vw, 8rem)"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--shell)",
+      "text": "var(--wp--preset--color--deep)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--body)",
+      "fontSize": "var(--wp--preset--font-size--medium)",
+      "lineHeight": "1.75",
+      "fontWeight": "350"
+    },
+    "spacing": {
+      "padding": {
+        "left": "clamp(1.1rem, 4vw, 2.75rem)",
+        "right": "clamp(1.1rem, 4vw, 2.75rem)"
+      },
+      "blockGap": "1.3rem"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--display)",
+          "fontWeight": "500",
+          "lineHeight": "1.05",
+          "letterSpacing": "-0.01em"
+        },
+        "color": {
+          "text": "var(--wp--preset--color--deep)"
+        }
+      },
+      "h1": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--xx-large)"
+        }
+      },
+      "h2": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--x-large)"
+        }
+      },
+      "h3": {
+        "typography": {
+          "fontSize": "1.7rem"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var(--wp--preset--color--sea)"
+        },
+        ":hover": {
+          "color": {
+            "text": "var(--wp--preset--color--sea-dark)"
+          }
+        }
+      },
+      "button": {
+        "color": {
+          "background": "var(--wp--preset--color--sea)",
+          "text": "var(--wp--preset--color--white)"
+        },
+        "border": {
+          "radius": "0px"
+        },
+        "typography": {
+          "fontWeight": "500",
+          "fontSize": "0.8rem",
+          "letterSpacing": "0.16em",
+          "textTransform": "uppercase"
+        },
+        "spacing": {
+          "padding": {
+            "top": "1.15em",
+            "bottom": "1.15em",
+            "left": "2.2em",
+            "right": "2.2em"
+          }
+        },
+        ":hover": {
+          "color": {
+            "background": "var(--wp--preset--color--sea-dark)"
+          }
+        }
+      }
+    },
+    "blocks": {
+      "core/navigation": {
+        "typography": {
+          "fontSize": "0.78rem",
+          "fontWeight": "500",
+          "letterSpacing": "0.16em",
+          "textTransform": "uppercase"
+        }
+      },
+      "core/separator": {
+        "color": {
+          "text": "var(--wp--preset--color--line)"
+        }
+      },
+      "core/quote": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--display)",
+          "fontSize": "1.9rem",
+          "lineHeight": "1.3",
+          "fontWeight": "500",
+          "fontStyle": "italic"
+        }
+      }
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ],
+  "customTemplates": [
+    {
+      "name": "page-full",
+      "title": "Full width (no title)",
+      "postTypes": [
+        "page"
+      ]
+    }
+  ]
+}

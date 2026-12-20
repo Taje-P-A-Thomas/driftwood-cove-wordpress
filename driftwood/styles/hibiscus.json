@@ -1,0 +1,61 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.4/theme.json",
+  "version": 2,
+  "title": "Hibiscus",
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "white",
+          "name": "White",
+          "color": "#ffffff"
+        },
+        {
+          "slug": "shell",
+          "name": "Shell",
+          "color": "#fdf6f3"
+        },
+        {
+          "slug": "sand",
+          "name": "Sand",
+          "color": "#f7e6df"
+        },
+        {
+          "slug": "sea",
+          "name": "Sea",
+          "color": "#a63d52"
+        },
+        {
+          "slug": "sea-dark",
+          "name": "Deep sea",
+          "color": "#7c2a3c"
+        },
+        {
+          "slug": "deep",
+          "name": "Night",
+          "color": "#2a1419"
+        },
+        {
+          "slug": "coral",
+          "name": "Coral",
+          "color": "#e39a3b"
+        },
+        {
+          "slug": "wood",
+          "name": "Driftwood",
+          "color": "#b07c6a"
+        },
+        {
+          "slug": "mist",
+          "name": "Mist",
+          "color": "#7d6a6e"
+        },
+        {
+          "slug": "line",
+          "name": "Line",
+          "color": "#efd9d1"
+        }
+      ]
+    }
+  }
+}
