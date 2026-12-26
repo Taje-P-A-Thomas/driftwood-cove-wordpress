@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Driftwood Cove enhancements
  * Description: Green-season label on "From" prices, easier-to-read grey and coral text, and no footer social icons that lead nowhere. Built by Taje Thomas.
- * Version: 1.1.0
+ * Version: 1.1.1
  * Author: Taje Thomas
  */
 if (!defined('ABSPATH')) { exit; }
@@ -31,7 +31,7 @@ add_action('wp_enqueue_scripts', function () {
 }, 30);
 
 
-// Muted grey and the coral labels were slightly too pale on the sand and white backgrounds; deepen them a little.
+// Muted grey and the coral labels were slightly too pale on the sand and white backgrounds; deepen them a little, and lift the small footer print.
 add_action('wp_head', function () {
-  echo '<style id="driftwood-enhancements">:root,body{--cw-muted:#56676a;--c-mist:#56676a}.eyebrow:not(.eyebrow--light),.drift-card__tag{color:#a84f33}.section--deep .eyebrow:not(.eyebrow--light){color:#f3c2ad}</style>';
+  echo '<style id="driftwood-enhancements">:root,body{--cw-muted:#56676a;--c-mist:#56676a}.eyebrow:not(.eyebrow--light),.drift-card__tag{color:#a84f33}.section--deep .eyebrow:not(.eyebrow--light){color:#f3c2ad}.site-footer__base{color:#a9bbb9}.site-footer .cw-concept{opacity:1}.site-footer .cw-hours dd,.site-footer .cw-hours__note{opacity:1}</style>';
 }, 30);
