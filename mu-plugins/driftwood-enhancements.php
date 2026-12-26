@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Driftwood Cove enhancements
- * Description: Green-season label on "From" prices, and no footer social icons that lead nowhere. Built by Taje Thomas.
- * Version: 1.0.0
+ * Description: Green-season label on "From" prices, easier-to-read grey and coral text, and no footer social icons that lead nowhere. Built by Taje Thomas.
+ * Version: 1.1.0
  * Author: Taje Thomas
  */
 if (!defined('ABSPATH')) { exit; }
@@ -28,4 +28,10 @@ add_action('template_redirect', function () {
 }, 1);
 add_action('wp_enqueue_scripts', function () {
   wp_add_inline_script('cw-site', "(function(){var fix=function(el){var p=el.querySelector('.drift-quote__hint');if(p&&p.innerHTML.indexOf(' a night. ')>-1&&p.innerHTML.indexOf('green season')<0){p.innerHTML=p.innerHTML.replace(' a night. ',' a night in green season (Apr 16 to Dec 14). ');}};document.querySelectorAll('[data-drift-quote]').forEach(function(el){fix(el);new MutationObserver(function(){fix(el);}).observe(el,{childList:true,subtree:true});});})();");
+}, 30);
+
+
+// Muted grey and the coral labels were slightly too pale on the sand and white backgrounds; deepen them a little.
+add_action('wp_head', function () {
+  echo '<style id="driftwood-enhancements">:root,body{--cw-muted:#56676a;--c-mist:#56676a}.eyebrow:not(.eyebrow--light),.drift-card__tag{color:#a84f33}.section--deep .eyebrow:not(.eyebrow--light){color:#f3c2ad}</style>';
 }, 30);
