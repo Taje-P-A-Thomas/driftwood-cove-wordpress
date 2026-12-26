@@ -1,5 +1,7 @@
 # Driftwood Cove
 
+![CI](https://github.com/Taje-P-A-Thomas/driftwood-cove-wordpress/actions/workflows/ci.yml/badge.svg)
+
 WordPress theme code for the Driftwood Cove site.
 
 ## Contents
