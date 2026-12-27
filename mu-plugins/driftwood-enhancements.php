@@ -4,6 +4,8 @@
  * Description: Green-season label on "From" prices, easier-to-read grey and coral text, and no footer social icons that lead nowhere. Built by Taje Thomas.
  * Version: 1.1.1
  * Author: Taje Thomas
+ * License: GPL-2.0-or-later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  */
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
