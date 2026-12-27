@@ -22,7 +22,18 @@
 
 <!-- wp:columns {"align":"wide","className":"drift-exps"} -->
 <div class="wp-block-columns alignwide drift-exps"><!-- wp:column {"className":"drift-exp"} -->
-<div class="wp-block-column drift-exp"><?php echo cw_image_block( 'raft', 'A bamboo raft on the Rio Grande', array( 'class' => 'drift-exp__img', 'size' => 'large', 'align' => '' ) ); ?>
+<div class="wp-block-column drift-exp">
+<?php
+echo cw_image_block(
+	'raft',
+	'A bamboo raft on the Rio Grande',
+	array(
+		'class' => 'drift-exp__img',
+		'size'  => 'large',
+		'align' => '',
+	)
+);
+?>
 
 <!-- wp:heading {"level":3,"className":"drift-exp__title"} -->
 <h3 class="wp-block-heading drift-exp__title">Raft the Rio Grande</h3>
@@ -34,7 +45,18 @@
 <!-- /wp:column -->
 
 <!-- wp:column {"className":"drift-exp"} -->
-<div class="wp-block-column drift-exp"><?php echo cw_image_block( 'lagoon', 'The Blue Lagoon, deep blue water ringed by forest', array( 'class' => 'drift-exp__img', 'size' => 'large', 'align' => '' ) ); ?>
+<div class="wp-block-column drift-exp">
+<?php
+echo cw_image_block(
+	'lagoon',
+	'The Blue Lagoon, deep blue water ringed by forest',
+	array(
+		'class' => 'drift-exp__img',
+		'size'  => 'large',
+		'align' => '',
+	)
+);
+?>
 
 <!-- wp:heading {"level":3,"className":"drift-exp__title"} -->
 <h3 class="wp-block-heading drift-exp__title">Swim the Blue Lagoon</h3>
@@ -46,7 +68,18 @@
 <!-- /wp:column -->
 
 <!-- wp:column {"className":"drift-exp"} -->
-<div class="wp-block-column drift-exp"><?php echo cw_image_block( 'dinner', 'A candlelit table by the water at dusk', array( 'class' => 'drift-exp__img', 'size' => 'large', 'align' => '' ) ); ?>
+<div class="wp-block-column drift-exp">
+<?php
+echo cw_image_block(
+	'dinner',
+	'A candlelit table by the water at dusk',
+	array(
+		'class' => 'drift-exp__img',
+		'size'  => 'large',
+		'align' => '',
+	)
+);
+?>
 
 <!-- wp:heading {"level":3,"className":"drift-exp__title"} -->
 <h3 class="wp-block-heading drift-exp__title">Dinner by the water</h3>

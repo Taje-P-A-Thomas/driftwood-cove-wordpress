@@ -6,7 +6,18 @@
  */
 ?>
 <!-- wp:group {"align":"full","className":"page-hero page-hero--image","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull page-hero page-hero--image"><?php echo cw_image_block( 'raft', 'A bamboo raft on the Rio Grande', array( 'class' => 'page-hero__img', 'size' => 'full', 'align' => '' ) ); ?>
+<div class="wp-block-group alignfull page-hero page-hero--image">
+<?php
+echo cw_image_block(
+	'raft',
+	'A bamboo raft on the Rio Grande',
+	array(
+		'class' => 'page-hero__img',
+		'size'  => 'full',
+		'align' => '',
+	)
+);
+?>
 
 <!-- wp:group {"className":"page-hero__copy","layout":{"type":"constrained"}} -->
 <div class="wp-block-group page-hero__copy"><!-- wp:paragraph {"className":"eyebrow eyebrow--light"} -->
@@ -26,7 +37,18 @@
 <!-- wp:group {"align":"full","className":"section","layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignfull section"><!-- wp:group {"align":"wide","className":"drift-exp-list","layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignwide drift-exp-list"><!-- wp:group {"className":"drift-exp-row","layout":{"type":"flex","flexWrap":"wrap"}} -->
-<div class="wp-block-group drift-exp-row"><?php echo cw_image_block( 'raft', 'A bamboo raft on the Rio Grande', array( 'class' => 'drift-exp-row__img', 'size' => 'large', 'align' => '' ) ); ?>
+<div class="wp-block-group drift-exp-row">
+<?php
+echo cw_image_block(
+	'raft',
+	'A bamboo raft on the Rio Grande',
+	array(
+		'class' => 'drift-exp-row__img',
+		'size'  => 'large',
+		'align' => '',
+	)
+);
+?>
 
 <!-- wp:group {"className":"drift-exp-row__copy","layout":{"type":"constrained"}} -->
 <div class="wp-block-group drift-exp-row__copy"><!-- wp:paragraph {"className":"eyebrow"} -->
@@ -44,7 +66,18 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"drift-exp-row","layout":{"type":"flex","flexWrap":"wrap"}} -->
-<div class="wp-block-group drift-exp-row"><?php echo cw_image_block( 'lagoon', 'The Blue Lagoon, deep blue water ringed by forest', array( 'class' => 'drift-exp-row__img', 'size' => 'large', 'align' => '' ) ); ?>
+<div class="wp-block-group drift-exp-row">
+<?php
+echo cw_image_block(
+	'lagoon',
+	'The Blue Lagoon, deep blue water ringed by forest',
+	array(
+		'class' => 'drift-exp-row__img',
+		'size'  => 'large',
+		'align' => '',
+	)
+);
+?>
 
 <!-- wp:group {"className":"drift-exp-row__copy","layout":{"type":"constrained"}} -->
 <div class="wp-block-group drift-exp-row__copy"><!-- wp:paragraph {"className":"eyebrow"} -->
@@ -62,7 +95,18 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"drift-exp-row","layout":{"type":"flex","flexWrap":"wrap"}} -->
-<div class="wp-block-group drift-exp-row"><?php echo cw_image_block( 'dinner', 'A candlelit table by the water at dusk', array( 'class' => 'drift-exp-row__img', 'size' => 'large', 'align' => '' ) ); ?>
+<div class="wp-block-group drift-exp-row">
+<?php
+echo cw_image_block(
+	'dinner',
+	'A candlelit table by the water at dusk',
+	array(
+		'class' => 'drift-exp-row__img',
+		'size'  => 'large',
+		'align' => '',
+	)
+);
+?>
 
 <!-- wp:group {"className":"drift-exp-row__copy","layout":{"type":"constrained"}} -->
 <div class="wp-block-group drift-exp-row__copy"><!-- wp:paragraph {"className":"eyebrow"} -->
@@ -80,7 +124,18 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"drift-exp-row","layout":{"type":"flex","flexWrap":"wrap"}} -->
-<div class="wp-block-group drift-exp-row"><?php echo cw_image_block( 'breakfast', 'Breakfast of ackee, fruit and coffee on a veranda', array( 'class' => 'drift-exp-row__img', 'size' => 'large', 'align' => '' ) ); ?>
+<div class="wp-block-group drift-exp-row">
+<?php
+echo cw_image_block(
+	'breakfast',
+	'Breakfast of ackee, fruit and coffee on a veranda',
+	array(
+		'class' => 'drift-exp-row__img',
+		'size'  => 'large',
+		'align' => '',
+	)
+);
+?>
 
 <!-- wp:group {"className":"drift-exp-row__copy","layout":{"type":"constrained"}} -->
 <div class="wp-block-group drift-exp-row__copy"><!-- wp:paragraph {"className":"eyebrow"} -->
@@ -98,7 +153,18 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"drift-exp-row","layout":{"type":"flex","flexWrap":"wrap"}} -->
-<div class="wp-block-group drift-exp-row"><?php echo cw_image_block( 'beach', 'The beach below the villas, with a wooden boat on the sand', array( 'class' => 'drift-exp-row__img', 'size' => 'large', 'align' => '' ) ); ?>
+<div class="wp-block-group drift-exp-row">
+<?php
+echo cw_image_block(
+	'beach',
+	'The beach below the villas, with a wooden boat on the sand',
+	array(
+		'class' => 'drift-exp-row__img',
+		'size'  => 'large',
+		'align' => '',
+	)
+);
+?>
 
 <!-- wp:group {"className":"drift-exp-row__copy","layout":{"type":"constrained"}} -->
 <div class="wp-block-group drift-exp-row__copy"><!-- wp:paragraph {"className":"eyebrow"} -->
@@ -116,7 +182,18 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"drift-exp-row","layout":{"type":"flex","flexWrap":"wrap"}} -->
-<div class="wp-block-group drift-exp-row"><?php echo cw_image_block( 'hero', 'Driftwood Cove at sunset, with villas above a calm bay', array( 'class' => 'drift-exp-row__img', 'size' => 'large', 'align' => '' ) ); ?>
+<div class="wp-block-group drift-exp-row">
+<?php
+echo cw_image_block(
+	'hero',
+	'Driftwood Cove at sunset, with villas above a calm bay',
+	array(
+		'class' => 'drift-exp-row__img',
+		'size'  => 'large',
+		'align' => '',
+	)
+);
+?>
 
 <!-- wp:group {"className":"drift-exp-row__copy","layout":{"type":"constrained"}} -->
 <div class="wp-block-group drift-exp-row__copy"><!-- wp:paragraph {"className":"eyebrow"} -->

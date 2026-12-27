@@ -40,7 +40,19 @@
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"center"} -->
-<div class="wp-block-column is-vertically-aligned-center"><?php echo cw_image_block( 'beach', 'The beach below the villas, with a wooden boat on the sand', array( 'class' => 'drift-arch reveal', 'size' => 'large', 'align' => '' ) ); ?></div>
+<div class="wp-block-column is-vertically-aligned-center">
+<?php
+echo cw_image_block(
+	'beach',
+	'The beach below the villas, with a wooden boat on the sand',
+	array(
+		'class' => 'drift-arch reveal',
+		'size'  => 'large',
+		'align' => '',
+	)
+);
+?>
+</div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>
 <!-- /wp:group -->

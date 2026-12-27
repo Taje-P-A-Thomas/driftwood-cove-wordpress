@@ -32,7 +32,19 @@
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"center","width":"40%"} -->
-<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:40%"><?php echo cw_image_block( 'breakfast', 'Breakfast of ackee, fruit and coffee on a veranda', array( 'class' => 'drift-arch drift-arch--sm reveal', 'size' => 'large', 'align' => '' ) ); ?></div>
+<div class="wp-block-column is-vertically-aligned-center" style="flex-basis:40%">
+<?php
+echo cw_image_block(
+	'breakfast',
+	'Breakfast of ackee, fruit and coffee on a veranda',
+	array(
+		'class' => 'drift-arch drift-arch--sm reveal',
+		'size'  => 'large',
+		'align' => '',
+	)
+);
+?>
+</div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>
 <!-- /wp:group -->

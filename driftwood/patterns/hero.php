@@ -6,7 +6,18 @@
  */
 ?>
 <!-- wp:group {"align":"full","className":"drift-hero","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull drift-hero"><?php echo cw_image_block( 'hero', 'Driftwood Cove at sunset, with villas above a calm bay', array( 'class' => 'drift-hero__img', 'size' => 'full', 'align' => '' ) ); ?>
+<div class="wp-block-group alignfull drift-hero">
+<?php
+echo cw_image_block(
+	'hero',
+	'Driftwood Cove at sunset, with villas above a calm bay',
+	array(
+		'class' => 'drift-hero__img',
+		'size'  => 'full',
+		'align' => '',
+	)
+);
+?>
 
 <!-- wp:group {"align":"wide","className":"drift-hero__copy","layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignwide drift-hero__copy"><!-- wp:paragraph {"className":"eyebrow eyebrow--light"} -->
