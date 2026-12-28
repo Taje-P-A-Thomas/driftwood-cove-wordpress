@@ -128,7 +128,7 @@ function drift_enquiry_html( $villa = 0 ) {
 		)
 	);
 	$html .= '</div></div>' . cw_form_traps();
-	$html .= '<p class="cw-form__status" role="status"></p><button type="submit" class="cw-btn drift-book__send">Send enquiry</button><p class="drift-book__small">Nothing is charged now. We reply within a day to confirm, then ask for a 30% deposit.</p>';
+	$html .= '<p class="cw-form__status" role="status"></p><button type="submit" class="cw-btn drift-book__send">Send enquiry</button><p class="drift-book__small">Nothing is charged when you send it. Right after, you can pay the 30% deposit with PayPal’s test sandbox (no real money) to hold the dates, and we reply within a day.</p>';
 	$html .= '<noscript><p>The calendar needs JavaScript. Email us your dates and we\'ll reply with a quote.</p></noscript></form></div>';
 	return $html;
 }

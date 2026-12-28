@@ -36,7 +36,7 @@
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>We confirm within a day and hold your dates.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>Pay a 30% deposit to secure them.</li>
+<li>Pay a 30% deposit to secure them. You can pay it right after you send the enquiry with PayPal’s test sandbox, so no real money moves.</li>
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li>The rest is due 30 days before you arrive.</li>
 <!-- /wp:list-item --></ul>

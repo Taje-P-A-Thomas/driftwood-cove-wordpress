@@ -123,6 +123,7 @@ cw_block(
 				$html .= '<div class="drift-mosaic" data-cw-lightbox>';
 				foreach ( array_slice( $photos, 0, 5 ) as $i => $pid ) {
 					$alt   = get_post_meta( $pid, '_wp_attachment_image_alt', true );
+					$alt   = '' !== trim( (string) $alt ) ? $alt : get_the_title( $id ) . ', photo ' . ( $i + 1 );
 					$html .= '<button type="button" class="drift-mosaic__item drift-mosaic__item--' . $i . '" aria-label="' . esc_attr( 'View photo: ' . $alt ) . '">' . wp_get_attachment_image(
 						$pid,
 						0 === $i ? 'full' : 'large',

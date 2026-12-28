@@ -54,7 +54,7 @@
 
 <!-- wp:details -->
 <details class="wp-block-details"><summary>How do I book?</summary><!-- wp:paragraph -->
-<p>Send an enquiry with your dates. We'll confirm within a day and hold the dates while you pay a 30% deposit. The rest is due 30 days before you arrive.</p>
+<p>Send an enquiry with your dates. We'll confirm within a day and hold the dates while you pay a 30% deposit, which you can pay straight away with PayPal’s test sandbox (no real money). The rest is due 30 days before you arrive.</p>
 <!-- /wp:paragraph --></details>
 <!-- /wp:details -->
 
