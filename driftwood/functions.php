@@ -6,11 +6,12 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
-define( 'CW_VER', '1.0.0' );
+define( 'CW_VER', '1.1.0' );
 define( 'CW_PFX', 'drift' );
 define( 'CW_NAME', 'Driftwood Cove' );
 define( 'CW_DIR', get_template_directory() );
 define( 'CW_URI', get_template_directory_uri() );
+define( 'CW_CHECK_PAGE', 'contact' );
 define( 'CW_THEME_COLOR', '#1f6f78' );
 
 require CW_DIR . '/inc/core.php';
