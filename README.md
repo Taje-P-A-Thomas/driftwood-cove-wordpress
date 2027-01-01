@@ -8,6 +8,15 @@ A full WordPress block theme for **Driftwood Cove**, a five-villa resort in Port
 
 Built by Taje Thomas.
 
+## Screenshots
+
+From the live site, January 2027.
+
+| | |
+| --- | --- |
+| ![Home with the availability search](docs/screenshots/home.jpg)<br>Home with the availability search | ![Plan your stay: live calendar with nightly prices](docs/screenshots/plan-your-stay.jpg)<br>Plan your stay: live calendar with nightly prices |
+| ![Contact page with the check-your-status panel](docs/screenshots/status-check.jpg)<br>Contact page with the check-your-status panel | |
+
 ## Features
 
 - An availability search that shows which villas are free for the chosen dates and what each costs
