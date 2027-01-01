@@ -114,7 +114,7 @@
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"className":"cw-concept"} -->
-<p class="cw-concept">Concept website by Tajé Thomas. Driftwood Cove is a fictional resort; villas, rates, guests and reviews are placeholders.</p>
+<p class="cw-concept">Concept website. Designed and Developed by Tajé Pierre André Thomas. Driftwood Cove is a fictional resort; villas, rates, guests and reviews are placeholders.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->

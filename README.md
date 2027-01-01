@@ -6,7 +6,7 @@ A full WordPress block theme for **Driftwood Cove**, a five-villa resort in Port
 
 **Live site:** https://driftwoodcove.42web.io
 
-Built by Taje Thomas.
+Designed and Developed by Tajé Pierre André Thomas.
 
 ## Screenshots
 
